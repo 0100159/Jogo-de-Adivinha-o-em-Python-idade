@@ -1,0 +1,19 @@
+from datetime import datetime
+
+# Lista de nomes e anos de nascimento
+pessoas = {
+    "Ana": 2005,
+    "Bruno": 1998,
+    "Carlos": 1980,
+    "Diana": 2010
+}
+
+# Obtém o ano atual automaticamente
+ano_atual = datetime.now().year
+
+print("📅 Descobrindo as idades:")
+
+# Calcula e exibe a idade de cada pessoa
+for nome, ano_nascimento in pessoas.items():
+    idade = ano_atual - ano_nascimento
+    print(f"{nome} tem {idade} anos.")
